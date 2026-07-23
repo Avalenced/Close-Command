@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "closecommand",
+  "version": "${version}",
+  "name": "Close Command",
+  "description": "/close shuts the game down after a set timer. handy for falling asleep with minecraft open. takes anything from milliseconds to years, plus a 'safe' flag to save first.",
+  "authors": [
+    "Avalenced"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Avalenced/Close-Command",
+    "repo": "https://github.com/Avalenced/Close-Command",
+    "issues": "https://github.com/Avalenced/Close-Command/issues",
+    "sources": "https://github.com/Avalenced/Close-Command"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.closecommand.CloseCommandMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
